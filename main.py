@@ -120,7 +120,7 @@ class NumberGenApp(MDApp):
         screen.add_widget(hist_label)
         screen.add_widget(scroll)
 
-        # showoing current game numbers.
+        # showing current game numbers.
         self.update_list_ui()
 
         return screen
